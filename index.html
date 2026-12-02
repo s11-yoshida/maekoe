@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; img-src 'self' https://toolbox.marketingtools.apple.com; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0C0E0C">
+  <meta name="robots" content="max-image-preview:large">
+
+  <title>マエコエ ― 前回の記録から次の重量を提案する筋トレ記録アプリ</title>
+  <meta name="description"
+        content="前回のセット・重量・回数から今日の提案を自動で出します。記録はワンタップ。プログラム自動作成・108種目フォームTIP・AIコーチ（Apple Intelligence）搭載。無料。">
+
+  <!-- canonical -->
+  <link rel="canonical" href="https://s11-yoshida.github.io/maekoe/">
+
+  <!-- OGP -->
+  <meta property="og:type"        content="website">
+  <meta property="og:site_name"   content="マエコエ">
+  <meta property="og:title"       content="マエコエ｜筋トレ記録・次回重量提案">
+  <meta property="og:description" content="前回の記録から今日の重量・回数・セット数を提案。ジムでの記録をワンタップで。iOS 無料アプリ。">
+  <meta property="og:url"         content="https://s11-yoshida.github.io/maekoe/">
+  <meta property="og:image"       content="https://s11-yoshida.github.io/maekoe/og.png">
+  <meta property="og:image:width"  content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt"   content="マエコエ — 前より、少し強く。白クマキャラクターと筋トレ記録アプリのスクリーンショット">
+  <meta property="og:locale"      content="ja_JP">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="マエコエ｜筋トレ記録・次回重量提案">
+  <meta name="twitter:description" content="前回の記録から今日の重量・回数・セット数を提案。iOS 無料アプリ。">
+  <meta name="twitter:image"       content="https://s11-yoshida.github.io/maekoe/og.png">
+  <meta name="twitter:image:alt"   content="マエコエ — 前より、少し強く。白クマキャラクターと筋トレ記録アプリのスクリーンショット">
+
+  <!-- Apple Smart Banner -->
+  <meta name="apple-itunes-app" content="app-id=6796909803">
+
+  <!-- Favicon -->
+  <link rel="icon"             href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon"             href="assets/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/style.css">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://s11-yoshida.github.io/maekoe/#org",
+        "name": "マエコエ開発チーム",
+        "url": "https://s11-yoshida.github.io/maekoe/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://s11-yoshida.github.io/maekoe/assets/icon-512.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://s11-yoshida.github.io/maekoe/#site",
+        "url": "https://s11-yoshida.github.io/maekoe/",
+        "name": "マエコエ",
+        "description": "前回の記録から今日の重量・回数・セット数を提案する iPhone 用の筋トレ記録アプリ",
+        "publisher": { "@id": "https://s11-yoshida.github.io/maekoe/#org" },
+        "inLanguage": "ja"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://s11-yoshida.github.io/maekoe/#app",
+        "name": "マエコエ",
+        "alternateName": [
+          "マエコエ｜筋トレ記録・次回重量提案",
+          "Maekoe"
+        ],
+        "description": "マエコエは、前回のトレーニング記録をもとに、今日のセット数・重量・回数を自動で提案する iPhone 用の筋トレ記録アプリです。名前の由来は「前回超え」。漸進性過負荷（プログレッシブ・オーバーロード）の原則を、記録の手間なく実践できるように設計されています。プログラム自動作成、108種目のフォームTIPつきイラスト、AI コーチ（Apple Intelligence）、全期間のボリューム分析まですべて無料。広告なし、サブスクリプションなし。",
+        "operatingSystem": "iOS 26 以降",
+        "applicationCategory": "HealthApplication",
+        "inLanguage": "ja",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY",
+          "url": "https://apps.apple.com/jp/app/id6796909803"
+        },
+        "installUrl": "https://apps.apple.com/jp/app/id6796909803",
+        "sameAs": "https://apps.apple.com/jp/app/id6796909803",
+        "image": "https://s11-yoshida.github.io/maekoe/assets/icon-512.png",
+        "screenshot": [
+          "https://s11-yoshida.github.io/maekoe/assets/ss01.webp",
+          "https://s11-yoshida.github.io/maekoe/assets/ss02.webp",
+          "https://s11-yoshida.github.io/maekoe/assets/ss03.webp",
+          "https://s11-yoshida.github.io/maekoe/assets/ss04.webp"
+        ],
+        "featureList": [
+          "前回の記録から今日のセット・重量・回数を自動提案",
+          "初めての種目でも一度記録すれば次回の提案が出る",
+          "プログラム自動生成（PPL・3分割など）",
+          "108種目のフォームTIPつきイラスト",
+          "AI コーチ（端末内処理・Apple Intelligence）",
+          "Strong・Hevy CSV インポート",
+          "iCloud 同期",
+          "全期間ボリューム分析",
+          "レストタイマー・プレート計算・RM 換算",
+          "次のトレーニング日のお知らせ（任意）",
+          "広告なし・サブスクリプションなし・無料"
+        ],
+        "author": { "@id": "https://s11-yoshida.github.io/maekoe/#org" },
+        "publisher": { "@id": "https://s11-yoshida.github.io/maekoe/#org" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://s11-yoshida.github.io/maekoe/#webpage",
+        "url": "https://s11-yoshida.github.io/maekoe/",
+        "name": "マエコエ ― 前回の記録から次の重量を提案する筋トレ記録アプリ",
+        "description": "前回のセット・重量・回数から今日の提案を自動で出します。記録はワンタップ。プログラム自動作成・108種目フォームTIP・AIコーチ（Apple Intelligence）搭載。無料。",
+        "inLanguage": "ja",
+        "dateModified": "2026-12-02",
+        "isPartOf": { "@id": "https://s11-yoshida.github.io/maekoe/#site" },
+        "about": { "@id": "https://s11-yoshida.github.io/maekoe/#app" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://s11-yoshida.github.io/maekoe/og.png",
+          "width": 1200,
+          "height": 630
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://s11-yoshida.github.io/maekoe/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "無料ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、すべての機能を無料でお使いいただけます。広告もサブスクリプションもありません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "他のアプリから記録を移せますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Strong・Hevy のデータは CSV で取り込めます（最初の画面からも操作できます）。記録の書き出しに対応していないアプリ（筋トレMEMO など）からは、直接移せません（2026年12月時点）。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "データはどこに保存されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "すべて端末の中に保存されます。開発者のサーバーはありません。iCloud 同期（任意）をオンにすると、機種変更・複数端末での利用が可能になります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "対応機種を教えてください。",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "iOS 26 以降を搭載した iPhone でお使いいただけます。AI コーチ（週次振り返り・クイック記録）は Apple Intelligence 対応機種が必要です。AI 非対応の機種でも、週次振り返りの数値行はご利用いただけます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "次回の重量はどう決まりますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "前回、すべてのセットで目標の回数に届いていれば、重量を上げます（例：65kg×8回×3セット → 67.5kg×6回×3セット）。届いていなければ、同じ重量で回数を伸ばす提案になります（例：65kg×7・8・6回 → 65kg×8回×3セット）。伸びが止まったときは、重量やレップレンジの変え時も提案します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "初めての種目でも提案は出ますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい、出ます。初めての種目は、いつもの重量と回数を一度入れるだけで全セットが埋まり、終わったらすぐ次回の提案が見られます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "漸進性過負荷（プログレッシブ・オーバーロード）とは何ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "前回より少しだけ重く、少しだけ多く負荷をかけることで筋肉の成長を促す、筋トレの基本原則です。マエコエはこの原則をもとに、毎回の記録から次回の提案を作ります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Android 版はありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "マエコエは iPhone 専用アプリです。Android 版はありません。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<!-- ============================================================
+     ヘッダー
+     ============================================================ -->
+<header class="site-header">
+  <div class="container">
+    <a href="." class="site-logo">
+      <img src="assets/favicon-192.png" alt="マエコエ アプリアイコン" width="36" height="36">
+      <span class="site-logo-name">マエコエ</span>
+    </a>
+    <nav class="header-nav" aria-label="ダウンロード">
+      <a href="https://apps.apple.com/jp/app/id6796909803" class="header-dl-link">App Store で見る</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============================================================
+     メインコンテンツ
+     ============================================================ -->
+<main>
+
+  <!-- ① ヒーロー -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <span class="hero-tagline">前より、少し強く。</span>
+
+        <h1>
+          <span class="app-name">マエコエ</span>
+          <span class="h1-sub">筋トレ記録アプリ ―<br class="h1-br">
+          前回の記録から、今日の重量・回数・セット数を提案</span>
+        </h1>
+
+        <p class="hero-definition">
+          マエコエは、前回のトレーニング記録をもとに、今日のセット数・重量・回数を自動で提案する iPhone 用の筋トレ記録アプリです。名前の由来は「前回超え」。前回より少しだけ重く、少しだけ多く負荷をかける漸進性過負荷（プログレッシブ・オーバーロード）の原則を、記録の手間なく実践できるように設計されています。iOS 26 以降の iPhone に対応。無料で、広告やサブスクリプションはありません。
+        </p>
+
+        <p class="hero-description">
+          ジムでの1分1秒を記録に奪われないこと。それでいて、成長の実感を毎週届けること。<br>
+          プログラム自動作成・108種目フォームTIP・AIコーチ（Apple Intelligence）まで、すべて無料。
+        </p>
+
+        <div class="hero-badges">
+          <a href="https://apps.apple.com/jp/app/id6796909803" class="hero-badge-link">
+            <img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/ja-jp?size=250x83"
+                 alt="App Store からダウンロード" width="163" height="60">
+          </a>
+          <span class="platform-note">iOS 26 以降の iPhone に対応</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="assets/hero-char.webp"
+             alt="マエコエのマスコットキャラクター・白クマがステップ台に乗っているイラスト"
+             class="hero-char-img"
+             width="528" height="460">
+      </div>
+    </div>
+  </section>
+
+  <!-- ② 提案のしくみ -->
+  <section class="flow-section">
+    <div class="container">
+      <span class="section-label">提案のしくみ</span>
+      <h2 class="section-title">前回の記録が、今日の提案になる</h2>
+      <p class="section-lead">
+        毎回のトレーニングが次回への地図になります。記録すれば自動で次回の提案が更新されます。
+      </p>
+
+      <div class="flow-examples">
+        <div class="flow-example">
+          <p class="flow-example-label">例 ① 全セットで目標の回数に届いたとき</p>
+          <div class="flow-row">
+            <div class="flow-prev">
+              <span class="flow-label">前回</span>
+              <span class="flow-value">65 kg × 8回 × 3セット</span>
+            </div>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <div class="flow-today">
+              <span class="flow-label">次回の提案</span>
+              <span class="flow-value">67.5 kg × 6回 × 3セット</span>
+            </div>
+          </div>
+          <p class="flow-note">重量を上げ、回数は少なめから再スタート（ベンチプレス）</p>
+        </div>
+        <div class="flow-example">
+          <p class="flow-example-label">例 ② 目標の回数に届かなかったとき</p>
+          <div class="flow-row">
+            <div class="flow-prev">
+              <span class="flow-label">前回</span>
+              <span class="flow-value">65 kg × 7・8・6回</span>
+            </div>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <div class="flow-today">
+              <span class="flow-label">次回の提案</span>
+              <span class="flow-value">65 kg × 8回 × 3セット</span>
+            </div>
+          </div>
+          <p class="flow-note">重量はそのまま、あと3回（ベンチプレス）</p>
+        </div>
+      </div>
+
+      <div class="flow-steps">
+        <div class="flow-step">
+          <span class="flow-step-num">Step 01</span>
+          <h3 class="flow-step-title">前回の記録を確認</h3>
+          <p class="flow-step-desc">前回の重量・回数・セット数が自動で表示されます。</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">Step 02</span>
+          <h3 class="flow-step-title">今日の提案を見る</h3>
+          <p class="flow-step-desc">前回記録をもとに今日のセット・重量・回数が提案されています。</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">Step 03</span>
+          <h3 class="flow-step-title">ワンタップで記録</h3>
+          <p class="flow-step-desc">提案値をワンタップで反映。変えたい箇所だけ入力します。</p>
+        </div>
+        <div class="flow-step">
+          <span class="flow-step-num">Step 04</span>
+          <h3 class="flow-step-title">次回の提案を確認</h3>
+          <p class="flow-step-desc">完了画面にすべての種目の「次回の提案」が表示されます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ 機能3つ + その他 -->
+  <section class="features-section">
+    <div class="container">
+      <span class="section-label">主な機能</span>
+      <h2 class="section-title">毎回の前回超えを、シンプルに</h2>
+      <p class="section-lead">
+        前回超えに必要なものが、すべて1つのアプリにまとまっています。
+      </p>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <span class="feature-num">01</span>
+          <h3 class="feature-title">前回超えを、ワンタップで</h3>
+          <p class="feature-desc">
+            前回の記録をワンタップで反映。変えたいところだけ入力するだけ。
+            初めての種目でも、一度記録するとその場で次回の提案が出ます。
+          </p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-num">02</span>
+          <h3 class="feature-title">プログラムから、今日やることまで</h3>
+          <p class="feature-desc">
+            PPL・3分割などのプログラムを目標・経験・器具に合わせて自動生成。
+            今日の種目、次の予定日まで迷いなく進められます。
+          </p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-num">03</span>
+          <h3 class="feature-title">AI コーチが毎週ひとこと</h3>
+          <p class="feature-desc">
+            今週の自己記録や停滞、来週の焦点をアプリが数字で整理し、AI コーチがひとこと添えます。
+            AI の処理は端末の中だけ（Apple Intelligence 対応機種）。データは外に出ません。
+          </p>
+        </div>
+      </div>
+
+      <div class="other-features">
+        <h3>そのほかの機能</h3>
+        <ul>
+          <li>108種目のフォームTIPつきイラスト（作用筋ハイライト付き）</li>
+          <li>種目ごとの推定1RM（e1RM）推移グラフ</li>
+          <li>部位別の筋肉回復度ガイド</li>
+          <li>週次達成率・トレーニング密度ヒートマップ</li>
+          <li>体重比で判定する筋力レベル（5段階）</li>
+          <li>部位別ボリューム・体重/体脂肪率/筋肉量の推移</li>
+          <li>レストタイマー・プレート計算・RM 換算表</li>
+          <li>次のトレーニング日のお知らせ（任意）</li>
+          <li>Strong・Hevy の記録を CSV で取り込み</li>
+          <li>JSON の書き出し・読み込み対応</li>
+          <li>iCloud 同期（任意）</li>
+          <li>ヘルスケア連携（任意）</li>
+          <li>「ベンチ 60キロ 8回 3セット」の自然言語クイック記録（Apple Intelligence 対応機種）</li>
+          <li>マイルストーン実績（初めての PR・100 セッションなど）</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ スクリーンショット -->
+  <section class="screenshots-section">
+    <div class="container">
+      <span class="section-label">画面</span>
+      <h2 class="section-title">アプリの画面</h2>
+      <p class="section-lead">記録と前回の反映・完了画面での次回の提案・プログラムの自動生成まで、すっきり使えるダークデザインで。</p>
+
+      <div class="screenshots-grid">
+        <img src="assets/ss01.webp"
+             alt="ベンチプレスの記録画面。前回は65kg×8回×3セット。次回の提案として67.5kg×6回×3セットが出ていて、［提案を反映］と［前回を反映］のボタンがある"
+             width="440" height="956" loading="eager">
+        <img src="assets/ss02.webp"
+             alt="ベンチプレスの記録画面で［前回を反映］を押したところ。前回は65kg×7・8・6回で、提案は65kg×8回×3セット（あと3回）。「前回を反映しました」の知らせと［取り消す］が出ている"
+             width="440" height="956" loading="lazy">
+        <img src="assets/ss03.webp"
+             alt="トレーニングの完了画面。プッシュの日の1種目・3セット・総負荷量1560kgと、ベンチプレスの次回の提案67.5kg×6回×3セット"
+             width="440" height="956" loading="lazy">
+        <img src="assets/ss04.webp"
+             alt="プログラムの自動生成のプレビュー。肥大・中級者・週3日・60分の条件で作ったプッシュ・プル・レッグ（月・水・金）と、プッシュの日の6種目"
+             width="440" height="956" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ こんな人に -->
+  <section class="audience-section">
+    <div class="container">
+      <span class="section-label">こんな人に</span>
+      <h2 class="section-title">マエコエが向いている人</h2>
+      <p class="section-lead">
+        前回の記録をもとに継続的に成長したい人のために作りました。
+      </p>
+      <ul class="audience-list">
+        <li>毎回同じ重量で止まっていて、次に何をすればいいかわからない</li>
+        <li>記録はつけているが、前回の重量を覚えておくのが面倒</li>
+        <li>PPL やプログラム管理をしたいが、何から始めればいいかわからない</li>
+        <li>筋トレのデータを外部のサーバーに送りたくない</li>
+        <li>有料サブスクや広告なしで使いたい</li>
+        <li>Strong や Hevy から乗り換えたい、または試してみたい</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ⑥ よくある質問 -->
+  <section class="faq-section">
+    <div class="container">
+      <span class="section-label">よくある質問</span>
+      <h2 class="section-title">よくある質問</h2>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <h3 class="faq-q">無料ですか？</h3>
+          <p class="faq-a">はい、すべての機能を無料でお使いいただけます。広告もサブスクリプションもありません。</p>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-q">他のアプリから記録を移せますか？</h3>
+          <p class="faq-a">Strong・Hevy のデータは CSV で取り込めます（最初の画面からも操作できます）。記録の書き出しに対応していないアプリ（筋トレMEMO など）からは、直接移せません（2026年12月時点）。</p>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-q">データはどこに保存されますか？</h3>
+          <p class="faq-a">すべて端末の中に保存されます。開発者のサーバーはありません。iCloud 同期（任意）をオンにすると、機種変更・複数端末での利用が可能になります。</p>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-q">対応機種を教えてください。</h3>
+          <p class="faq-a">iOS 26 以降を搭載した iPhone でお使いいただけます。AI コーチ（週次振り返り・クイック記録）は Apple Intelligence 対応機種が必要です。AI 非対応の機種でも、週次振り返りの数値行はご利用いただけます。</p>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-q">次回の重量はどう決まりますか？</h3>
+          <p class="faq-a">前回、すべてのセットで目標の回数に届いていれば、重量を上げます（例：65kg×8回×3セット → 67.5kg×6回×3セット）。届いていなければ、同じ重量で回数を伸ばす提案になります（例：65kg×7・8・6回 → 65kg×8回×3セット）。伸びが止まったときは、重量やレップレンジの変え時も提案します。</p>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-q">初めての種目でも提案は出ますか？</h3>
+          <p class="faq-a">はい、出ます。初めての種目は、いつもの重量と回数を一度入れるだけで全セットが埋まり、終わったらすぐ次回の提案が見られます。</p>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-q">漸進性過負荷（プログレッシブ・オーバーロード）とは何ですか？</h3>
+          <p class="faq-a">前回より少しだけ重く、少しだけ多く負荷をかけることで筋肉の成長を促す、筋トレの基本原則です。マエコエはこの原則をもとに、毎回の記録から次回の提案を作ります。</p>
+        </div>
+
+        <div class="faq-item">
+          <h3 class="faq-q">Android 版はありますか？</h3>
+          <p class="faq-a">マエコエは iPhone 専用アプリです。Android 版はありません。</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑦ 開発・お問い合わせ -->
+  <section class="about-section">
+    <div class="container">
+      <span class="section-label">開発・お問い合わせ</span>
+      <h2 class="section-title">マエコエ開発チーム</h2>
+      <p class="section-lead">
+        「前より、少し強く。」を合言葉に、ジムでの記録をシンプルにするアプリを作っています。
+      </p>
+      <div class="about-links">
+        <a href="https://s11-yoshida.github.io/maekoe-legal/">プライバシーポリシー</a>
+        <a href="https://s11-yoshida.github.io/maekoe-legal/support">サポート・お問い合わせ</a>
+        <a href="https://apps.apple.com/jp/app/id6796909803">App Store でマエコエを開く</a>
+      </div>
+      <p class="about-last-updated">最終更新: <time datetime="2026-12-02">2026年12月2日</time></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     フッター
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-dl">
+      <a href="https://apps.apple.com/jp/app/id6796909803">App Store で見る</a>
+    </p>
+    <p class="footer-legal">
+      Apple、Apple のロゴ、iPhone は、米国およびその他の国で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

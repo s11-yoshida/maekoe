@@ -1,0 +1,619 @@
+/* ============================================================
+   マエコエ LP — style.css
+   デザイン: クワイエット・ダーク
+   ============================================================ */
+
+/* ---- トークン ---- */
+:root {
+  --bg:        #0C0E0C;
+  --surface:   #171A16;
+  --hairline:  #30342D;
+  --text:      #F4F6F1;
+  --muted:     #858B81;
+  --accent:    #B7FF3C;
+  --accent-fg: #11140D;
+  --radius-card: 14px;
+  --font-stack: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+                "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+
+/* ---- リセット・ベース ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-stack);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---- レイアウト ---- */
+.container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ---- ヘッダー ---- */
+.site-header {
+  padding: 20px 0 16px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.site-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-logo:hover {
+  text-decoration: none;
+}
+
+.site-logo img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+}
+
+.site-logo-name {
+  letter-spacing: 0.03em;
+}
+
+.header-nav {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.header-dl-link {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  padding: 6px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.header-dl-link:hover,
+.header-dl-link:focus-visible {
+  text-decoration: none;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* ---- ヒーロー ---- */
+.hero {
+  padding: 60px 0 48px;
+}
+
+.hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+@media (min-width: 640px) {
+  .hero .container {
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+  }
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-tagline {
+  display: block;
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+  text-transform: none;
+}
+
+.hero-text h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 .app-name {
+  color: var(--accent);
+  display: block;
+}
+
+.h1-sub {
+  display: block;
+  font-size: clamp(0.95rem, 3vw, 1.65rem);
+  font-weight: 700;
+  margin-top: 6px;
+  line-height: 1.35;
+}
+
+.hero-description {
+  font-size: 1rem;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* AI 参照用の定義段落 */
+.hero-definition {
+  background: var(--surface);
+  border-left: 3px solid var(--hairline);
+  border-radius: 0 var(--radius-card) var(--radius-card) 0;
+  padding: 16px 20px;
+  font-size: 0.95rem;
+  color: var(--text);
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.hero-badges {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.hero-badge-link {
+  display: inline-block;
+  line-height: 0;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.hero-badge-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.platform-note {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.hero-visual {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-char-img {
+  width: 220px;
+  height: auto;
+}
+
+@media (min-width: 640px) {
+  .hero-char-img {
+    width: 260px;
+  }
+}
+
+/* ---- セクション共通 ---- */
+section {
+  padding: 56px 0;
+}
+
+section + section {
+  border-top: 1px solid var(--hairline);
+}
+
+.section-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+.section-lead {
+  font-size: 1rem;
+  color: var(--muted);
+  line-height: 1.65;
+  margin-bottom: 36px;
+  max-width: 56ch;
+}
+
+/* ---- 提案のしくみ ---- */
+.flow-section .flow-examples {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.flow-section .flow-example {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 20px;
+}
+
+.flow-example-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.flow-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.flow-prev,
+.flow-today {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.flow-label {
+  font-size: 0.72rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.flow-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.flow-today .flow-value {
+  color: var(--accent);
+}
+
+.flow-arrow {
+  font-size: 1.5rem;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+
+.flow-note {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.flow-steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 480px) {
+  .flow-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 720px) {
+  .flow-steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.flow-step {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.flow-step-num {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+}
+
+.flow-step-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.flow-step-desc {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+/* ---- 機能3つ ---- */
+.features-section .features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+@media (min-width: 640px) {
+  .features-section .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.feature-card {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.feature-num {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+}
+
+.feature-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.feature-desc {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* その他の機能 */
+.other-features {
+  margin-top: 8px;
+}
+
+.other-features h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.other-features ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+@media (min-width: 480px) {
+  .other-features ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.other-features ul li {
+  font-size: 0.88rem;
+  color: var(--muted);
+  padding-left: 16px;
+  position: relative;
+  line-height: 1.5;
+}
+
+.other-features ul li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: var(--hairline);
+}
+
+/* ---- スクリーンショット ---- */
+.screenshots-section .screenshots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 560px) {
+  .screenshots-section .screenshots-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.screenshots-section .screenshots-grid img {
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ---- こんな人に ---- */
+.audience-section .audience-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.audience-section .audience-list li {
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  padding: 16px 20px;
+  font-size: 0.95rem;
+  color: var(--text);
+  line-height: 1.55;
+  border-left: 3px solid var(--hairline);
+}
+
+/* ---- よくある質問 ---- */
+.faq-section .faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--hairline);
+  padding: 20px 0;
+}
+
+.faq-item:first-child {
+  border-top: 1px solid var(--hairline);
+}
+
+.faq-q {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.faq-a {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ---- 開発・お問い合わせ ---- */
+.about-section .about-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.about-section .about-links a {
+  font-size: 0.9rem;
+}
+
+.about-last-updated {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+/* ---- フッター ---- */
+.site-footer {
+  border-top: 1px solid var(--hairline);
+  padding: 36px 0 32px;
+}
+
+.footer-dl {
+  margin-bottom: 16px;
+}
+
+.footer-legal {
+  font-size: 0.75rem;
+  color: var(--muted);
+  line-height: 1.65;
+  max-width: 60ch;
+}
+
+/* ---- ユーティリティ ---- */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---- モバイル（max 479px）---- */
+@media (max-width: 479px) {
+  /* h1 サブタイトルの強制改行を非表示にしてテキストを折り返す */
+  .h1-br {
+    display: none;
+  }
+
+  /* フロー例のカードを縦積みにし矢印を非表示 */
+  .flow-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .flow-arrow {
+    display: none;
+  }
+}
